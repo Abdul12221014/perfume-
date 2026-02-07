@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | L'Essence</title>
+    <meta name="description"
+        content="Sign in to your L'Essence account to explore your signature scents and manage your collection.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="login-body">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-login">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="index.html" class="nav-link">← Back to Home</a>
+            </div>
+
+            <a href="index.html" class="brand-logo">L'Essence</a>
+
+            <div class="nav-right">
+                <a href="#" class="nav-link">Help</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Container -->
+    <div class="login-container">
+        <!-- Left Side - Brand Section -->
+        <div class="login-brand-section">
+            <div class="brand-overlay"></div>
+            <div class="brand-content">
+                <h1 class="brand-heading">Welcome Back</h1>
+                <p class="brand-subheading">Your signature awaits.</p>
+                <div class="brand-quote">
+                    <em>"Scent is the only language that doesn't need translation."</em>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side - Form Section -->
+        <div class="login-form-section">
+            <div class="form-wrapper">
+                <div class="form-header">
+                    <h2>Sign In</h2>
+                    <p>Enter your details to access your account</p>
+                </div>
+
+                <form id="loginForm" class="login-form" novalidate>
+                    <!-- Email Field -->
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input"
+                            placeholder="your.email@example.com" required autocomplete="email">
+                        <span class="form-error" id="emailError"></span>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <div class="password-input-wrapper">
+                            <input type="password" id="password" name="password" class="form-input"
+                                placeholder="Enter your password" required autocomplete="current-password">
+                            <button type="button" class="password-toggle" id="passwordToggle"
+                                aria-label="Toggle password visibility">
+                                <i class="ph ph-eye" id="toggleIcon"></i>
+                            </button>
+                        </div>
+                        <span class="form-error" id="passwordError"></span>
+                    </div>
+
+                    <!-- Remember Me & Forgot Password -->
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="rememberMe" name="rememberMe">
+                            <span class="checkmark"></span>
+                            <span class="checkbox-label">Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-login">Sign In</button>
+
+                    <!-- Divider -->
+                    <div class="form-divider">
+                        <span>or continue with</span>
+                    </div>
+
+                    <!-- Social Login Buttons -->
+                    <div class="social-login">
+                        <button type="button" class="btn-social" id="googleLogin">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.874 2.684-6.615z"
+                                    fill="#4285F4" />
+                                <path
+                                    d="M9.003 18c2.43 0 4.467-.806 5.956-2.18L12.05 13.56c-.806.54-1.836.86-3.047.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9.003 18z"
+                                    fill="#34A853" />
+                                <path
+                                    d="M3.964 10.712c-.18-.54-.282-1.117-.282-1.71 0-.593.102-1.17.282-1.71V4.96H.957C.347 6.175 0 7.55 0 9.002c0 1.452.348 2.827.957 4.042l3.007-2.332z"
+                                    fill="#FBBC05" />
+                                <path
+                                    d="M9.003 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.464.891 11.426 0 9.003 0 5.482 0 2.438 2.017.957 4.958L3.964 7.29c.708-2.127 2.692-3.71 5.036-3.71z"
+                                    fill="#EA4335" />
+                            </svg>
+                            Google
+                        </button>
+                        <button type="button" class="btn-social" id="appleLogin">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M13.98 9.615c-.013-1.395 1.138-2.067 1.19-2.102-.649-.95-1.659-1.08-2.017-1.093-.858-.088-1.674.507-2.11.507-.435 0-1.108-.494-1.822-.481-938.009 1.656-.794 2.658-.794 1.002 0 1.635.58 2.088 1.556.253.543.346 1.067.365 1.108-.008.041-.708.272-1.773.272-.934 0-1.68-.382-2.226-1.073-.545-.69-.818-1.634-.818-2.83 0-1.196.284-2.14.852-2.83.568-.692 1.344-1.038 2.328-1.038.935 0 1.671.37 2.207 1.11.537.74.805 1.752.805 3.035z"
+                                    fill="currentColor" />
+                                <path
+                                    d="M11.745 2.782c.388-.471.651-.1.124 1.123-.526.014-.975-.314-.975-.757 0-.142.024-.274.071-.396.313-.368.572-.636.904-.97z"
+                                    fill="currentColor" />
+                            </svg>
+                            Apple
+                        </button>
+                    </div>
+
+                    <!-- Success Message -->
+                    <div class="form-message success-message" id="successMessage">
+                        <i class="ph ph-check-circle"></i>
+                        <span>Login successful! Redirecting...</span>
+                    </div>
+
+                    <!-- Error Message -->
+                    <div class="form-message error-message" id="errorMessage">
+                        <i class="ph ph-warning-circle"></i>
+                        <span id="errorText">Invalid credentials. Please try again.</span>
+                    </div>
+                </form>
+
+                <!-- Sign Up Link -->
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="#" class="signup-link">Create one</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>

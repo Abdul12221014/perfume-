@@ -1,0 +1,54 @@
+/* --- Product Card Updates --- */
+.product-identity-sub {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--color-accent);
+    margin-bottom: var(--spacing-sm);
+    font-weight: 500;
+}
+
+.product-story {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-xs);
+    line-height: 1.6;
+    padding: 0 var(--spacing-sm);
+}
+
+.product-moment {
+    font-size: 0.8rem;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-sm);
+    display: block;
+    opacity: 0.8;
+}
+
+/* --- Testimonials Section --- */
+.testimonials-section {
+    background-color: var(--color-bg);
+    padding: var(--spacing-lg) 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.testimonial-item p {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* Adjust Product Info Height if needed */
+.product-info {
+    padding-top: var(--spacing-xs);
+}

@@ -1,0 +1,531 @@
+/* ====================================
+   Login Page Styles
+   ==================================== */
+
+/* Body Specific Styles */
+.login-body {
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* Navigation Override for Login Page */
+.navbar-login {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+    mix-blend-mode: normal;
+    color: var(--color-text);
+    padding: var(--spacing-sm) var(--spacing-lg);
+}
+
+/* ====================================
+   Login Container
+   ==================================== */
+.login-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    width: 100%;
+}
+
+/* ====================================
+   Brand Section (Left Side)
+   ==================================== */
+.login-brand-section {
+    position: relative;
+    background-image: url('file:///Users/abdulkadir/.gemini/antigravity/brain/7cefaa04-70ab-4bed-bd08-460deb6c2ac9/login_background_perfume_1769279903027.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-lg);
+    overflow: hidden;
+}
+
+.brand-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, 
+        rgba(212, 175, 55, 0.15) 0%, 
+        rgba(244, 241, 234, 0.85) 100%);
+    backdrop-filter: blur(2px);
+}
+
+.brand-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 500px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.brand-heading {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-style: italic;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text);
+    line-height: 1.1;
+}
+
+.brand-subheading {
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-lg);
+    letter-spacing: 0.05em;
+}
+
+.brand-quote {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: var(--color-text);
+    opacity: 0.8;
+    font-style: italic;
+    line-height: 1.6;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(26, 26, 26, 0.15);
+}
+
+/* ====================================
+   Form Section (Right Side)
+   ==================================== */
+.login-form-section {
+    background-color: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-lg);
+    overflow-y: auto;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 440px;
+    animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-header h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text);
+}
+
+.form-header p {
+    color: var(--color-text-light);
+    font-size: 0.95rem;
+}
+
+/* ====================================
+   Form Styles
+   ==================================== */
+.login-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: var(--spacing-md);
+}
+
+.form-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    font-size: 1rem;
+    font-family: var(--font-body);
+    border: 1px solid rgba(26, 26, 26, 0.15);
+    background-color: #fff;
+    color: var(--color-text);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-input::placeholder {
+    color: #aaa;
+}
+
+.form-input:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.form-input.error {
+    border-color: #d32f2f;
+}
+
+.form-error {
+    display: block;
+    color: #d32f2f;
+    font-size: 0.8rem;
+    margin-top: 0.4rem;
+    min-height: 1.2rem;
+    font-style: italic;
+}
+
+/* Password Input with Toggle */
+.password-input-wrapper {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--color-text-light);
+    cursor: pointer;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+    color: var(--color-text);
+}
+
+.password-toggle i {
+    font-size: 1.2rem;
+}
+
+/* ====================================
+   Form Options
+   ==================================== */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+/* Custom Checkbox */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+}
+
+.checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkmark {
+    width: 18px;
+    height: 18px;
+    border: 1px solid rgba(26, 26, 26, 0.3);
+    background-color: #fff;
+    margin-right: 0.6rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkbox-container:hover .checkmark {
+    border-color: var(--color-accent);
+}
+
+.checkbox-container input:checked ~ .checkmark {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.checkbox-container input:checked ~ .checkmark::after {
+    content: '✓';
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.checkbox-label {
+    font-size: 0.9rem;
+    color: var(--color-text);
+}
+
+.forgot-password {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+    color: var(--color-accent);
+}
+
+/* ====================================
+   Buttons
+   ==================================== */
+.btn-login {
+    width: 100%;
+    padding: 1.1rem 2rem;
+    background-color: var(--color-text);
+    color: #fff;
+    border: 1px solid var(--color-text);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    margin-bottom: var(--spacing-md);
+}
+
+.btn-login:hover {
+    background-color: transparent;
+    color: var(--color-text);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+}
+
+/* ====================================
+   Divider
+   ==================================== */
+.form-divider {
+    position: relative;
+    text-align: center;
+    margin: var(--spacing-md) 0;
+}
+
+.form-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: rgba(26, 26, 26, 0.1);
+}
+
+.form-divider span {
+    position: relative;
+    background-color: var(--color-bg);
+    padding: 0 1rem;
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ====================================
+   Social Login Buttons
+   ==================================== */
+.social-login {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.btn-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.9rem 1.5rem;
+    background-color: #fff;
+    border: 1px solid rgba(26, 26, 26, 0.15);
+    color: var(--color-text);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-social:hover {
+    border-color: var(--color-text);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+}
+
+.btn-social svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* ====================================
+   Form Messages
+   ==================================== */
+.form-message {
+    display: none;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 1rem 1.2rem;
+    border-radius: 2px;
+    font-size: 0.9rem;
+    margin-top: var(--spacing-sm);
+    animation: slideDown 0.4s ease-out;
+}
+
+.form-message.show {
+    display: flex;
+}
+
+.success-message {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #81c784;
+}
+
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #e57373;
+}
+
+.form-message i {
+    font-size: 1.2rem;
+}
+
+/* ====================================
+   Form Footer
+   ==================================== */
+.form-footer {
+    text-align: center;
+    padding-top: var(--spacing-md);
+    border-top: 1px solid rgba(26, 26, 26, 0.05);
+    margin-top: var(--spacing-md);
+}
+
+.form-footer p {
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+}
+
+.signup-link {
+    color: var(--color-accent);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.signup-link:hover {
+    color: var(--color-text);
+    text-decoration: underline;
+}
+
+/* ====================================
+   Animations
+   ==================================== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====================================
+   Responsive Design
+   ==================================== */
+@media (max-width: 1024px) {
+    .login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .login-brand-section {
+        display: none;
+    }
+
+    .login-form-section {
+        padding: var(--spacing-md);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-login .nav-left,
+    .navbar-login .nav-right {
+        display: none;
+    }
+
+    .brand-logo {
+        flex: 1;
+        text-align: center;
+    }
+
+    .form-wrapper {
+        max-width: 100%;
+    }
+
+    .form-header h2 {
+        font-size: 2rem;
+    }
+
+    .social-login {
+        grid-template-columns: 1fr;
+    }
+
+    .login-form-section {
+        padding: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .form-header h2 {
+        font-size: 1.75rem;
+    }
+
+    .form-options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+
+    .btn-social {
+        font-size: 0.85rem;
+        padding: 0.8rem 1rem;
+    }
+}
